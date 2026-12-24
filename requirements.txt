@@ -1,0 +1,11 @@
+streamlit>=1.32.0
+apscheduler>=3.10.4
+sqlalchemy>=1.4.0,<2.0
+greenlet<3.2.0
+pandas>=2.0.0
+openpyxl>=3.1.2
+python-dotenv>=1.0.0
+email-validator>=2.1.0
+tzdata>=2024.1
+pytz>=2024.1
+pytest>=8.0.0
